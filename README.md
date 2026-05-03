@@ -134,10 +134,5 @@ This project is built to learn:
 
 ---
 
-## Author
 
-Built by Joy Swarnakar for learning Apache Kafka and backend scalability concepts.
-
-
-- Apache Kafka official concepts and beginner learning repositories inspired the architecture and workflow. :contentReference[oaicite:2]{index=2}
 
