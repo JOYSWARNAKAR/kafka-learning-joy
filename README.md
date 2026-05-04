@@ -17,6 +17,9 @@ This project is created for learning and experimenting with:
 It helps understand how modern backend systems process and stream data in real time. :contentReference[oaicite:1]{index=1}
 
 ---
+## Screenshot
+<img width="1920" height="1200" alt="Screenshot (960)" src="https://github.com/user-attachments/assets/6c5abe81-373a-44b9-aca6-7910bb3d44a6" />
+
 
 ## Tech Stack
 
